@@ -88,7 +88,7 @@ export function Footer() {
 
                     </div>
                     <div className={style.footer_bottom}>
-                        <p>&copy; {new Date().getFullYear()} Power Fitness. Created By Manish All rights reserved.</p>
+                        <p>&copy; {new Date().getFullYear()} Power Fitness. Created By Suvarna All rights reserved.</p>
                     </div>
                 </div>
             </footer>
